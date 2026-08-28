@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Screen Dimmer</title>
+
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+
+        <div class="header">
+
+            <div class="app-icon">
+                <img src="icon48.png" alt="Screen Dimmer">
+            </div>
+
+            <div class="header-text">
+                <h1>Screen Dimmer</h1>
+                <p>Reduce screen brightness</p>
+            </div>
+
+        </div>
+
+
+        <!-- BRIGHTNESS -->
+
+        <div class="brightness-card">
+
+            <div class="brightness-top">
+
+                <span class="brightness-title">
+                    Brightness
+                </span>
+
+                <span id="brightnessValue">
+                    50%
+                </span>
+
+            </div>
+
+
+            <div class="slider-container">
+
+                <span class="sun-icon">☀</span>
+
+                <input
+                    type="range"
+                    id="brightnessSlider"
+                    min="10"
+                    max="100"
+                    value="50"
+                >
+
+                <span class="sun-small">☀</span>
+
+            </div>
+
+
+            <div class="range-labels">
+
+                <span>Dark</span>
+                <span>Normal</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- POWER -->
+
+        <div class="power-card">
+
+            <div class="power-info">
+
+                <div class="power-icon">
+                    🌙
+                </div>
+
+                <div>
+
+                    <div class="power-title">
+                        Screen Dimmer
+                    </div>
+
+                    <div
+                        id="statusText"
+                        class="power-status"
+                    >
+                        Active
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <label class="switch">
+
+                <input
+                    type="checkbox"
+                    id="enableSwitch"
+                    checked
+                >
+
+                <span class="toggle-slider"></span>
+
+            </label>
+
+        </div>
+
+
+        <!-- QUICK SETTINGS -->
+
+        <div class="quick-section">
+
+            <div class="section-title">
+                Quick Dim
+            </div>
+
+            <div class="quick-buttons">
+
+                <button
+                    class="quick-btn"
+                    data-value="25"
+                >
+                    25%
+                </button>
+
+                <button
+                    class="quick-btn"
+                    data-value="40"
+                >
+                    40%
+                </button>
+
+                <button
+                    class="quick-btn"
+                    data-value="60"
+                >
+                    60%
+                </button>
+
+                <button
+                    class="quick-btn"
+                    data-value="80"
+                >
+                    80%
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- RESET -->
+
+        <button
+            id="resetButton"
+            class="reset-button"
+        >
+            ↻ Reset Brightness
+        </button>
+
+
+        <!-- FOOTER -->
+
+        <div class="footer">
+
+            Screen Dimmer
+            <span>•</span>
+            v1.0
+
+        </div>
+
+    </div>
+
+
+    <script src="popup.js"></script>
+
+</body>
+
+</html>
